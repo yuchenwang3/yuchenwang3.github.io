@@ -72,10 +72,13 @@ I also contribute fixes to the training and inference libraries I use.
 </div>
 
 <div class="item">
-  <p class="title">CineFlow: Parallel Video Generation</p>
-  <p class="meta">co-first author · with Prof. Fan Lai, UIUC · 2025–2026</p>
-  <p>Long videos are generated scene by scene, but many scenes don't depend on each other. Scheduling them in parallel gave
-  1.7–5.5× end-to-end speedups on 8 H100s across three video models.</p>
+  <p class="title"><a href="https://arxiv.org/abs/2611.10594">OneReel: Efficient Multi-Scene Video Generation with Scene-Structured Attention</a></p>
+  <p class="meta">Wei Zhang*, <b>Yuchen Wang</b>*, Tianrui Feng, Hongrui Wu, Chenfeng Xu, Fan Lai · 2026 ·
+    <a href="https://arxiv.org/abs/2611.10594">arXiv</a> · *equal contribution</p>
+  <p>Multi-scene videos don't need every frame to attend to every other frame. OneReel keeps full attention inside each
+  scene and passes information between scenes through a small shared memory of representative frames, so attention cost
+  grows linearly with the number of scenes. Without retraining, it is 1.7–4.9× faster end to end than dense attention
+  across four video models, and follows the text prompt much more accurately.</p>
 </div>
 
 <h2 id="open-source">Open source</h2>
