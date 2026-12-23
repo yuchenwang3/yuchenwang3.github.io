@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RareDx · ICLR 2027</title>
+  <meta name="description" content="Controlled Knowledge Integration and Graph-Grounded Policy Optimization for Rare-Disease Diagnosis. Accepted at ICLR 2027. Bo Zhang and Yuchen Wang contributed equally.">
+  <meta name="author" content="Yuchen Wang">
+  <link rel="canonical" href="https://yuchenwang3.github.io/projects/raredx/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="RareDx · ICLR 2027">
+  <meta property="og:description" content="Controlled Knowledge Integration and Graph-Grounded Policy Optimization for Rare-Disease Diagnosis. Accepted at ICLR 2027. Bo Zhang and Yuchen Wang contributed equally.">
+  <meta property="og:site_name" content="Yuchen Wang">
+  <meta property="og:url" content="https://yuchenwang3.github.io/projects/raredx/">
+  <meta property="og:image" content="https://yuchenwang3.github.io/assets/img/raredx-20261223.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RareDx · ICLR 2027">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" as="font" href="/assets/fonts/portfolio/Newsreader-latin-var.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="/assets/fonts/portfolio/Inter-latin-var.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","url":"https://yuchenwang3.github.io/projects/raredx/","name":"Controlled Knowledge Integration and Graph-Grounded Policy Optimization for Rare-Disease Diagnosis","sameAs":["https://openreview.net/forum?id=Y1xa7cmhcF","https://arxiv.org/abs/2609.35549"]}</script>
+</head>
+<body class="study">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top frame">
+  <a href="/" class="brand" aria-label="Yuchen Wang, home"><img src="/assets/img/favicon.svg" width="30" height="30" alt=""><span>Yuchen Wang</span></a>
+  <nav aria-label="Primary"><a href="/#research">All research</a><a href="/CV.pdf" class="cv" aria-label="CV (PDF)">CV <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main" class="frame">
+<article>
+  <header class="paperhead">
+    <p class="eyebrow">Accepted at ICLR 2027</p>
+    <h1>RareDx</h1>
+    <p class="subtitle">Controlled Knowledge Integration and Graph-Grounded Policy Optimization for Rare-Disease Diagnosis</p>
+    <p class="authors">Bo Zhang*, <strong>Yuchen Wang*</strong>, Dongbai Li, Matthew Yu Heng Wong, Qingkai Zeng, Lijun Wang, Tien-Yin Wong, Peng Cui, Tianyu Liu</p>
+    <p class="affiliation">* Equal contribution</p>
+    <div class="links"><a href="https://openreview.net/forum?id=Y1xa7cmhcF">OpenReview <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2609.35549">arXiv</a><a href="https://arxiv.org/pdf/2609.35549">Paper (PDF)</a><a href="https://openreview.net/forum?id=Y1xa7cmhcF&amp;noteId=3rFxk1dYE3">ICLR decision</a></div>
+  </header>
+  <p class="lede">How should a model learn from a diagnosis that is close but incorrect? We used a medical knowledge graph to reward related predictions during training, then evaluated whether the correct diagnosis appeared in the ranked list.</p>
+  <h2>From exact matches to graded rewards</h2>
+  <p>We first trained the model to produce a list of ten candidate diagnoses. During reinforcement learning, the reward considered relationships between diseases, the consistency of symptoms, and the rank of each prediction. Vocabulary and length constraints limited the benefit of inventing names or listing extra candidates.</p>
+  <h2>Results across eight benchmarks</h2>
+  <p>We compared direct model predictions with a system that can use additional evidence. The table reports macro-averaged hit rates for the full systems in the paper’s main evaluation. Hit@10 counts a case as correct if the target diagnosis appears anywhere in the top ten.</p>
+  <table>
+    <caption>Full system · Main evaluation</caption>
+    <thead><tr><th scope="col">System</th><th scope="col">Hit@1</th><th scope="col">Hit@5</th><th scope="col">Hit@10</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">RareDx-9B</th><td>20.11%</td><td>31.54%</td><td>38.34%</td></tr>
+      <tr><th scope="row">RareDx-27B</th><td>23.53%</td><td>36.56%</td><td><strong>40.76%</strong></td></tr>
+    </tbody>
+  </table>
+  <p>In a separate test, we chose when to use additional evidence on a validation split and then evaluated on held-out cases. Macro Hit@10 went from 30.54% to 37.34% for the 9B model and from 29.83% to 38.13% for the 27B model. These gains include the effect of routing.</p>
+  <p class="sourcenote">Source · <a href="https://arxiv.org/pdf/2609.35549">RareDx, main results and Appendix C</a></p>
+  <div class="endlinks links"><a href="https://openreview.net/forum?id=Y1xa7cmhcF">Read on OpenReview <span aria-hidden="true">↗</span></a><a href="/#research">More research</a></div>
+</article>
+</main>
+<footer class="frame">
+  <span>Yuchen Wang <span class="footdate">· December 2026</span></span>
+  <a href="mailto:yuchenwang0303@gmail.com">Email</a><a href="https://github.com/yuchenwang3">GitHub</a><a href="/privacy/">Privacy</a>
+</footer>
+</body>
+</html>
