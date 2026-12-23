@@ -120,6 +120,7 @@ main:not(.frame) p { margin-top: 1rem; }
 .byline strong { color: var(--ink); }
 .byline .venue, .eyebrow { color: var(--green); font-weight: 650; }
 .byline, .authors { text-wrap: pretty; }
+:is(.byline, .authors) sup { font-size: .95em; vertical-align: .08em; line-height: 0; }
 :is(.byline, .authors) > :is(span, strong) { white-space: nowrap; }
 .work .links { margin-top: .55rem; }
 .featured { display: grid; grid-template-columns: 1fr 16.2rem; align-items: center; gap: 2.5rem; }
