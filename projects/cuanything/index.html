@@ -3,19 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CUAnything · Computer-use evaluation</title>
+  <title>CUAnything: Turning Programmatic Workflows into Computer-Use Environments</title>
   <meta name="description" content="We evaluated DeepSeek V4.1 Flash on the same 600 AutomationBench workflows through APIs and graphical interfaces, using the original graders.">
   <meta name="author" content="Yuchen Wang">
+  <meta name="citation_title" content="CUAnything: Turning Programmatic Workflows into Computer-Use Environments">
+  <meta name="citation_author" content="Yuchen Wang">
+  <meta name="citation_author" content="Xiaoying Xing">
+  <meta name="citation_author" content="Tianyu Liu">
+  <meta name="citation_author" content="Kunyu Shi">
+  <meta name="citation_date" content="2026/12/02">
+  <meta name="citation_arxiv_id" content="2612.02927">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.02927">
+  <meta name="citation_doi" content="10.48550/arXiv.2612.02927">
   <link rel="canonical" href="https://yuchenwang3.github.io/projects/cuanything/">
+  <link rel="alternate" type="application/x-bibtex" href="https://yuchenwang3.github.io/projects/cuanything/citation.bib" title="CUAnything BibTeX">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="CUAnything · Computer-use evaluation">
+  <meta property="og:title" content="CUAnything: Turning Programmatic Workflows into Computer-Use Environments">
   <meta property="og:description" content="We evaluated DeepSeek V4.1 Flash on the same 600 AutomationBench workflows through APIs and graphical interfaces, using the original graders.">
   <meta property="og:site_name" content="Yuchen Wang">
   <meta property="og:url" content="https://yuchenwang3.github.io/projects/cuanything/">
-  <meta property="og:image" content="https://yuchenwang3.github.io/assets/img/cuanything-20261223.png?v=2">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="CUAnything · Computer-use evaluation">
+  <meta property="og:image" content="https://yuchenwang3.github.io/assets/img/cuanything-results.png">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="On 600 AutomationBench workflows, GUI completion ranged from 9.17% for DeepSeek V4.1 Flash to 65.50% for Gemini 4 Argon.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
@@ -23,7 +33,7 @@
   <link rel="preload" as="font" href="/assets/fonts/portfolio/Newsreader-latin-var.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="/assets/fonts/portfolio/Inter-latin-var.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","url":"https://yuchenwang3.github.io/projects/cuanything/","name":"CUAnything: Turning Programmatic Workflows into Computer-Use Environments","sameAs":["https://arxiv.org/abs/2612.02927"],"author":[{"@type":"Person","name":"Yuchen Wang","url":"https://yuchenwang3.github.io/"},{"@type":"Person","name":"Xiaoying Xing"},{"@type":"Person","name":"Tianyu Liu"},{"@type":"Person","name":"Kunyu Shi"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","url":"https://yuchenwang3.github.io/projects/cuanything/","name":"CUAnything: Turning Programmatic Workflows into Computer-Use Environments","sameAs":["https://arxiv.org/abs/2612.02927","https://doi.org/10.48550/arXiv.2612.02927"],"author":[{"@type":"Person","name":"Yuchen Wang","url":"https://yuchenwang3.github.io/"},{"@type":"Person","name":"Xiaoying Xing"},{"@type":"Person","name":"Tianyu Liu"},{"@type":"Person","name":"Kunyu Shi"}],"headline":"CUAnything: Turning Programmatic Workflows into Computer-Use Environments","datePublished":"2026-12-02","dateModified":"2026-12-25","isAccessibleForFree":true,"identifier":"arXiv:2612.02927","inLanguage":"en","image":"https://yuchenwang3.github.io/assets/img/cuanything-results.png","keywords":["computer use","GUI agents","AutomationBench","OfficeQA"],"hasPart":{"@type":"Dataset","name":"CUAnything aggregate GUI scores and paired counts","url":"https://github.com/yuchenwang3/yuchenwang3.github.io/tree/main/projects/cuanything","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://yuchenwang3.github.io/projects/cuanything/results.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://yuchenwang3.github.io/projects/cuanything/paired.csv"}]}}</script>
 </head>
 <body class="study">
 <a class="skip" href="#main">Skip to content</a>
@@ -39,7 +49,7 @@
     <p class="subtitle">Turning Programmatic Workflows into Computer-Use Environments</p>
     <p class="authors"><strong>Yuchen Wang</strong>, <span>Xiaoying Xing</span>, <span>Tianyu Liu</span>, <span>Kunyu Shi</span></p>
     <p class="affiliation">Alibaba Group</p>
-    <div class="links"><a href="https://arxiv.org/abs/2612.02927">arXiv <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/pdf/2612.02927">Paper (PDF)</a></div>
+    <div class="links"><a href="https://arxiv.org/abs/2612.02927">arXiv 2612.02927 <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/pdf/2612.02927v1">PDF</a><a href="https://github.com/yuchenwang3/yuchenwang3.github.io/tree/main/projects/cuanything">Results on GitHub</a><a href="citation.bib" download>BibTeX</a></div>
   </header>
   <p class="lede">Can an agent finish the same task when it has to use a screen? We compared API calls and mouse-and-keyboard actions on 600 workflows with the same model, starting states, and graders.</p>
   <figure class="chart">
@@ -73,7 +83,24 @@
     </tbody>
     <tfoot><tr><th scope="row">Total</th><td>55</td><td>545</td><td>600</td></tr></tfoot>
   </table>
-  <p>Each interface used its own agent loop. The API runner allowed 50 model turns, and the GUI agent had 400 steps. The two also exposed different sets of services. The comparison measures the two configurations as tested.</p>
+  <p>Each interface used its own agent loop. The API runner allowed 50 model turns, and the GUI agent had 400 steps. The two also exposed different sets of services. The comparison measures the two configurations as tested. <a href="paired.csv" download>Download paired counts (CSV)</a>.</p>
+  <h2>How often did agents finish in the GUI?</h2>
+  <p>Gemini 4 Argon completed 393 of the 600 workflows. GPT-6.1 Sol completed 335 and GPT-6 Astra completed 329. Even when Gemini left a workflow unfinished, it often passed many of its checks. Across all tasks its average partial score was 91.08%.</p>
+  <table>
+    <caption>AutomationBench with screenshots, mouse and keyboard · 600 tasks</caption>
+    <thead><tr><th scope="col">Agent</th><th scope="col">Full</th><th scope="col">Partial</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Gemini 4 Argon</th><td>65.50%</td><td>91.08%</td></tr>
+      <tr><th scope="row">GPT-6.1 Sol</th><td>55.83%</td><td>83.23%</td></tr>
+      <tr><th scope="row">GPT-6 Astra</th><td>54.83%</td><td>83.74%</td></tr>
+      <tr><th scope="row">Kimi K3</th><td>40.67%</td><td>59.56%</td></tr>
+      <tr><th scope="row">Qwen3.8 Max</th><td>35.50%</td><td>59.77%</td></tr>
+      <tr><th scope="row">DeepSeek V4.1 Flash</th><td>9.17%</td><td>29.62%</td></tr>
+    </tbody>
+  </table>
+  <p class="sourcenote">Each agent used its own configuration. <a href="https://arxiv.org/pdf/2612.02927v1#page=6">Table 2</a> reports the scores. <a href="results.csv" download>Download the GUI results, including OfficeQA (CSV)</a>.</p>
+  <h2>What happened when we doubled the budget?</h2>
+  <p>DeepSeek V4.1 Flash reached the 400-step limit on 432 of 600 GUI tasks. We reran a sample of 60 tasks with 800 steps. The agent finished nine tasks, up from five. Its average share of checks passed rose from 23.5% to 48.3%.</p>
   <h2>How the benchmark works</h2>
   <p>CUAnything builds a graphical workbench over an existing programmatic task. The agent reads screenshots, clicks, and types. The original grader checks the resulting state or the submitted answer, so different paths to the same outcome can earn the same score.</p>
   <p>We built environments for 600 AutomationBench workflows across six business domains and 246 OfficeQA questions. In a replay check on 60 workflows, the form and source replays agreed on all 60 final scores.</p>
